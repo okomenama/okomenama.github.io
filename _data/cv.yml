@@ -76,6 +76,12 @@ skills:
   certificates: ["Japan Statistical Society Certificate, Grade 1"]
 
 publications:
+  - authors: "Kubo, A., Santos Gutiérrez, M., Dunbar,O., & Sawada, Y."
+    year: 2026
+    title: "Signal-to-Noise Ratios of observations necessary to constrain AMOC tipping thresholds"
+    venue: "arXiv preprint"
+    detail: "arxiv:2612.05280"
+    url: "http://arxiv.org/abs/2612.05280"
   - authors: "Kubo, A., & Sawada, Y."
     year: 2026
     title: "Parametric Uncertainty in Prediction of AMOC Weakening by an Earth System Model"

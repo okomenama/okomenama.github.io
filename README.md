@@ -49,6 +49,17 @@ To add/update the downloadable CV PDF (the button at the top of the CV page):
 
 ## Deployment
 
+To publish local edits (e.g. after changing `_data/cv.yml` or replacing the
+CV PDF), run from the repo root:
+
+```bash
+./update.sh "Add new preprint"   # commit message is optional
+```
+
+It checks that the YAML files parse and that the public CV PDF contains no
+phone number, then commits all changes and pushes to `main`. The live site
+updates a few minutes later.
+
 Pushing to `main` triggers GitHub Pages' built-in Jekyll build automatically
 — no GitHub Actions workflow needed. Make sure the repository's
 **Settings → Pages → Build and deployment → Source** is set to
