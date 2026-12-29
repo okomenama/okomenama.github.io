@@ -7,7 +7,7 @@ permalink: /cv/
 # CV
 
 {% if site.cv_pdf_available %}
-<p><a class="btn" href="{{ site.cv_pdf | relative_url }}" target="_blank" rel="noopener">Download full CV (PDF)</a></p>
+<p><a class="btn" data-goatcounter-click="cv-pdf-download" data-goatcounter-title="CV PDF download" href="{{ site.cv_pdf | relative_url }}" target="_blank" rel="noopener">Download full CV (PDF)</a></p>
 {% endif %}
 
 ## Education
